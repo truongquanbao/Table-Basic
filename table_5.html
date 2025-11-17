@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 5 – Tổng hợp</title>
+  <style>
+      table {
+    width: 60%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-family: Arial;
+    box-shadow: 0 0 10px #ccc;
+  }
+
+  th {
+    background: #4CAF50;
+    color: white;
+    padding: 10px;
+    text-align: center;
+  }
+
+  td {
+    padding: 10px;
+    border: 1px solid #ddd;
+  }
+
+  tr:nth-child(even) {
+    background: #f2f2f2;
+  }
+
+  tfoot td {
+    background: #333;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+  }
+  </style>
+</head>
+<body>
+  <table>
+    <thead>
+      <tr>
+        <th>STT</th>
+        <th>Tên</th>
+        <th>Điểm</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>An</td>
+        <td>9</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Bình</td>
+        <td>8</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td rowspan="2">Hợp 2 hàng</td>
+        <td>7</td>
+      </tr>
+
+      <tr>
+        <td></td>
+        <td>6</td>
+      </tr>
+    </tbody>
+
+    <tfoot>
+      <tr>
+        <td colspan="3">Trung bình điểm: 7.5</td>
+      </tr>
+    </tfoot>
+  </table>
+</body>
+</html>
